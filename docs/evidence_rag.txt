@@ -1,0 +1,33 @@
+== 1. 环境与初始检查 ==
+GET /api/rag/stats -> 200  chunks=31  nodes={"math": 8, "code": 6, "linalg": 6, "calculus": 6, "mycourse": 5}
+   subjects={"math": "高等数学", "code": "程序设计", "linalg": "线性代数", "calculus": "微积分", "mycourse": "数字媒体艺术基础"}
+POST /api/search mode=bm25   -> 200    17.7 ms  top3=['geometric_series', 'comparison_test', 'series_convergence']
+POST /api/search mode=vector -> 200    17.0 ms  top3=['series_convergence', 'abs_cond_convergence', 'ratio_test']
+POST /api/search mode=graph  -> 200    16.2 ms  top3=['geometric_series', 'comparison_test', 'series_convergence']
+POST /api/search mode=hybrid -> 200    16.5 ms  top3=['geometric_series', 'comparison_test', 'series_convergence']
+GET /api/kg/u_1001 -> 200  nodes=31  edges=34
+   前 3 条边：[{"from": "limit_definition", "to": "series_convergence"}, {"from": "series_convergence", "to": "harmonic_series"}, {"from": "series_convergence", "to": "geometric_series"}]
+GET /api/path/u_1001?subject=math -> 200  共 8 节点，有序前 5：['limit_definition', 'series_convergence', 'harmonic_series', 'geometric_series', 'comparison_test']
+
+== 2. 步骤 2：Tutor 引用是否真的支撑回答 ==
+POST /api/tutor/explain  查询：为什么通项趋于 0 不一定收敛
+   HTTP 200
+   answer: 调和级数为什么发散：调和级数是 1 + 1/2 + 1/3 + …，通项趋于零但部分和按对数速度增长、无上界，因此发散。常用证明是把项按 2 的幂分组，每组和不小于 1/2，分组数…
+   refs:
+     - harmonic_series（调和级数为什么发散）
+     - series_convergence（级数的概念与收敛）
+     - comparison_test（比较判别法）
+   判断：answer 由 sources 的第 1 条拼出，引用片段为 harmonic_series 的摘要，其中「通项趋于零但部分和按对数增长、无上界」正是该问题的答案要点，引用成立。
+   首条引用 = harmonic_series；三路 signal 见下：
+     bm25: [{"node_id": "harmonic_series", "score": 20.7279}, {"node_id": "series_convergence", "score": 16.9718}, {"node_id": "comparison_test", "score": 6.9123}]
+     vector: [{"node_id": "series_convergence", "score": 0.3875}, {"node_id": "harmonic_series", "score": 0.2907}, {"node_id": "abs_cond_convergence", "score": 0.1345}]
+     graph: [{"node_id": "harmonic_series", "score": 1.0}, {"node_id": "series_convergence", "score": 0.5}, {"node_id": "comparison_test", "score": 0.3333}]
+
+== 3. 六步闭环 ==
+POST /api/agent/loop -> 200  ok=True  步骤数=6
+   1. Planner      plan
+   2. Tutor        explain
+   3. Curator      audit
+   4. Tester       quiz
+   5. Analyst      update
+   6. Orchestrator report
