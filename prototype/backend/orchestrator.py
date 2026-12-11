@@ -213,6 +213,13 @@ class Orchestrator:
         snap = self.analyst.snapshot(uid)
         return self.planner.plan(subject, mastered=snap["mastered"], limit=99)
 
+    def tutor_rag(self, query: str, mode: str = "hybrid", top_k: int = 3) -> dict:
+        """步骤 2 用：检索增强的讲解，返回 answer 与带 node_id 的 refs。"""
+        res = self.tutor.explain(query, mode=mode, top_k=top_k)
+        res["signals"] = self.retriever.search(query, mode=mode,
+                                               top_k=top_k)["signals"]
+        return res
+
     def run_loop(self, uid: str, subject: str, goal: str) -> dict:
         return run_loop(self.planner, self.tutor, self.tester, self.analyst,
                         self.curator, uid, subject, goal)
