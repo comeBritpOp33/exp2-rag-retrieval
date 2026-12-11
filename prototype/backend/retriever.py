@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import math
 import re
+import zlib
 from collections import Counter, defaultdict
 from typing import Dict, List, Optional, Tuple
 
@@ -37,12 +38,16 @@ def tokenize(text: str) -> List[str]:
     return tokens
 
 
+def bucket(tok: str) -> int:
+    """用 crc32 而不是内置 hash()：后者按进程随机加盐，会让评测不可复现。"""
+    return zlib.crc32(tok.encode("utf-8")) % VECTOR_DIM
+
+
 def hash_vec(tokens: List[str], weights: Optional[Dict[str, float]] = None) -> List[float]:
     """把 token 哈希到固定维度，得到稀疏向量的稠密表示。"""
     vec = [0.0] * VECTOR_DIM
     for tok in tokens:
-        h = (hash(tok) % VECTOR_DIM + VECTOR_DIM) % VECTOR_DIM
-        vec[h] += (weights or {}).get(tok, 1.0)
+        vec[bucket(tok)] += (weights or {}).get(tok, 1.0)
     return vec
 
 
@@ -122,7 +127,7 @@ class Retriever:
                 s *= 1.25
             if s > 0:
                 scores.append((self.corpus[i]["node_id"], s))
-        scores.sort(key=lambda x: -x[1])
+        scores.sort(key=lambda x: (-x[1], x[0]))
         return scores[:top_k]
 
     # ------------------------------------------------------------ 向量
@@ -136,7 +141,7 @@ class Retriever:
             s = cosine(q_vec, dv)
             if s > 0:
                 scores.append((self.corpus[i]["node_id"], s))
-        scores.sort(key=lambda x: -x[1])
+        scores.sort(key=lambda x: (-x[1], x[0]))
         return scores[:top_k]
 
     # ------------------------------------------------------------ 图
@@ -150,18 +155,20 @@ class Retriever:
         for rank, (nid, _score) in enumerate(seeds):
             base = 1.0 / (rank + 1)
             out[nid] = max(out.get(nid, 0.0), base)
-            frontier = {nid}
+            frontier = [nid]
             for depth in range(hops):
-                nxt = set()
+                nxt = []
                 for cur in frontier:
                     for pre in by_id[cur]["requires"]:
-                        nxt.add(pre)
+                        if pre not in nxt:
+                            nxt.append(pre)
                     for suc in self.successors.get(cur, []):
-                        nxt.add(suc)
+                        if suc not in nxt:
+                            nxt.append(suc)
                 for cand in nxt:
                     out[cand] = max(out.get(cand, 0.0), base / (2 ** (depth + 1)))
                 frontier = nxt
-        ranked = sorted(out.items(), key=lambda x: -x[1])
+        ranked = sorted(out.items(), key=lambda x: (-x[1], x[0]))
         return ranked[:top_k]
 
     # ------------------------------------------------------------ RRF
@@ -173,7 +180,7 @@ class Retriever:
         for w, lst in zip(weights, lists):
             for rank, (nid, _s) in enumerate(lst, start=1):
                 agg[nid] += w / (k + rank)
-        return sorted(agg.items(), key=lambda x: -x[1])
+        return sorted(agg.items(), key=lambda x: (-x[1], x[0]))
 
     # ------------------------------------------------------------ 四模式
     def search(self, query: str, mode: str = "hybrid", top_k: int = 3,
