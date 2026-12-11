@@ -1,0 +1,3075 @@
+{
+  "n_all": 21,
+  "n_core": 10,
+  "chunks": 31,
+  "all21": {
+    "bm25": {
+      "mode": "bm25",
+      "n": 21,
+      "top1": 14,
+      "top3": 17,
+      "avg_ms": 14.15,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ]
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ]
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ]
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "vec_basis"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "ratio_test"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "my_easing"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "mat_mul",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "mat_mul",
+            "determinant"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "chain_rule",
+            "integral_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "my_easing",
+            "my_keyframe"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "py_exception"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "vec_basis"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "linear_transform",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "py_scope",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    },
+    "vector": {
+      "mode": "vector",
+      "n": 21,
+      "top1": 13,
+      "top3": 15,
+      "avg_ms": 13.99,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "comparison_test"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "derivative_def",
+            "series_convergence",
+            "harmonic_series"
+          ]
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "py_generator"
+          ]
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "my_color",
+            "my_composition",
+            "py_class"
+          ]
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "my_storyboard"
+          ]
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "vec_basis",
+            "linear_transform"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "determinant",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "derivative_def",
+            "series_convergence",
+            "harmonic_series"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "comparison_test",
+            "harmonic_series",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "abs_cond_convergence",
+            "taylor_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "harmonic_series",
+            "series_convergence",
+            "abs_cond_convergence"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "linear_transform"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_generator",
+            "py_comprehension",
+            "fundamental_theorem"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_generator",
+            "py_scope"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "mat_mul",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "py_class",
+            "mat_mul"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "integral_def",
+            "py_scope"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "py_generator"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "partial_derivative",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "my_color",
+            "my_composition",
+            "py_class"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "my_storyboard"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "vec_basis",
+            "linear_transform"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "my_easing",
+            "linear_transform"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "py_scope",
+            "mat_mul"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    },
+    "graph": {
+      "mode": "graph",
+      "n": 21,
+      "top1": 14,
+      "top3": 17,
+      "avg_ms": 13.91,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "abs_cond_convergence",
+            "comparison_test"
+          ]
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "comparison_test"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "abs_cond_convergence",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "ratio_test",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "abs_cond_convergence",
+            "comparison_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "py_comprehension"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "py_scope"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "eigenvalue",
+            "mat_mul"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "mat_mul",
+            "vec_basis"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "chain_rule",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "my_easing",
+            "my_keyframe",
+            "my_storyboard"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "my_composition",
+            "my_easing"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "determinant",
+            "linear_transform"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "comparison_test",
+            "linear_transform"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "derivative_def",
+            "partial_derivative"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "n": 21,
+      "top1": 14,
+      "top3": 16,
+      "avg_ms": 14.17,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ]
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ]
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ]
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "linear_transform"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "mat_mul",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "mat_mul",
+            "determinant"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "chain_rule",
+            "integral_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "my_easing",
+            "my_keyframe",
+            "my_storyboard"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "py_exception",
+            "my_composition"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "linear_transform"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "linear_transform",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "py_scope",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    },
+    "no_graph": {
+      "mode": "no_graph",
+      "n": 21,
+      "top1": 14,
+      "top3": 16,
+      "avg_ms": 13.9,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "limit_definition",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ]
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "my_keyframe",
+            "harmonic_series",
+            "py_class"
+          ]
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "py_decorator",
+            "chain_rule",
+            "geometric_series"
+          ]
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "vec_basis"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "limit_definition",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "linear_transform"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "mat_mul",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "mat_mul",
+            "determinant"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "integral_def",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "my_easing",
+            "my_keyframe",
+            "py_decorator"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "py_exception",
+            "partial_derivative"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "my_keyframe",
+            "harmonic_series",
+            "py_class"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "py_decorator",
+            "chain_rule",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "vec_basis"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "linear_transform",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "py_scope",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    },
+    "no_vector": {
+      "mode": "no_vector",
+      "n": 21,
+      "top1": 14,
+      "top3": 16,
+      "avg_ms": 13.97,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ]
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ]
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ]
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "linear_transform"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "comparison_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "my_easing"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "mat_mul",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "mat_mul",
+            "determinant"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "chain_rule",
+            "integral_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "my_easing",
+            "my_keyframe",
+            "my_storyboard"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "py_exception",
+            "my_composition"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "linear_transform"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "linear_transform",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "derivative_def",
+            "py_scope"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    }
+  },
+  "core10": {
+    "bm25": {
+      "mode": "bm25",
+      "n": 10,
+      "top1": 6,
+      "top3": 9,
+      "avg_ms": 14.13,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "ratio_test"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "my_easing"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        }
+      ]
+    },
+    "vector": {
+      "mode": "vector",
+      "n": 10,
+      "top1": 6,
+      "top3": 8,
+      "avg_ms": 13.96,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "comparison_test"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "derivative_def",
+            "series_convergence",
+            "harmonic_series"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "determinant",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "derivative_def",
+            "series_convergence",
+            "harmonic_series"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "series_convergence",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "comparison_test",
+            "harmonic_series",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "abs_cond_convergence",
+            "taylor_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "harmonic_series",
+            "series_convergence",
+            "abs_cond_convergence"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "linear_transform"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_generator",
+            "py_comprehension",
+            "fundamental_theorem"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    },
+    "graph": {
+      "mode": "graph",
+      "n": 10,
+      "top1": 6,
+      "top3": 8,
+      "avg_ms": 14.17,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "abs_cond_convergence",
+            "comparison_test"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "abs_cond_convergence",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "ratio_test",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "abs_cond_convergence",
+            "comparison_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "py_comprehension"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "py_scope"
+          ],
+          "hit1": false,
+          "hit3": true
+        }
+      ]
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "n": 10,
+      "top1": 6,
+      "top3": 8,
+      "avg_ms": 14.15,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        }
+      ]
+    },
+    "no_graph": {
+      "mode": "no_graph",
+      "n": 10,
+      "top1": 6,
+      "top3": 8,
+      "avg_ms": 14.11,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "limit_definition",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "abs_cond_convergence",
+            "limit_definition",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "linear_transform"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        }
+      ]
+    },
+    "no_vector": {
+      "mode": "no_vector",
+      "n": 10,
+      "top1": 6,
+      "top3": 8,
+      "avg_ms": 14.01,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "power_series"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "comparison_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "my_easing"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        }
+      ]
+    }
+  },
+  "rewrite": {
+    "before": {
+      "mode": "hybrid",
+      "n": 21,
+      "top1": 14,
+      "top3": 16,
+      "avg_ms": 15.09,
+      "fails": [
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ]
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ]
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ]
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ]
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "linear_transform"
+          ]
+        }
+      ],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "limit_definition",
+            "abs_cond_convergence",
+            "series_convergence"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "comparison_test"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "mat_mul",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "mat_mul",
+            "determinant"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "chain_rule",
+            "integral_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "my_easing",
+            "my_keyframe",
+            "my_storyboard"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "py_exception",
+            "my_composition"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "harmonic_series",
+            "my_keyframe",
+            "py_class"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "geometric_series",
+            "chain_rule",
+            "py_decorator"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "mat_mul",
+            "power_series",
+            "linear_transform"
+          ],
+          "hit1": false,
+          "hit3": false
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "linear_transform",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "py_scope",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    },
+    "after": {
+      "mode": "hybrid",
+      "n": 21,
+      "top1": 18,
+      "top3": 21,
+      "avg_ms": 14.45,
+      "fails": [],
+      "rows": [
+        {
+          "query": "为什么有的级数越加越多最后会超过任何给定的数",
+          "expect": "harmonic_series",
+          "top3": [
+            "harmonic_series",
+            "limit_definition",
+            "geometric_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "数列里的项要多接近才算有极限",
+          "expect": "limit_definition",
+          "top3": [
+            "limit_definition",
+            "series_convergence",
+            "ratio_test"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "一项拆成两半一直加下去会不会收敛",
+          "expect": "geometric_series",
+          "top3": [
+            "geometric_series",
+            "abs_cond_convergence",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "通项里带阶乘的级数用什么办法判断",
+          "expect": "ratio_test",
+          "top3": [
+            "ratio_test",
+            "comparison_test",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "取绝对值以后就不收敛的级数叫什么",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "geometric_series",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "找更小的发散级数来证明它也发散",
+          "expect": "comparison_test",
+          "top3": [
+            "harmonic_series",
+            "comparison_test",
+            "geometric_series"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "算完收敛半径还要回头检查两端吗",
+          "expect": "power_series",
+          "top3": [
+            "power_series",
+            "taylor_series",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "部分和有界能不能直接说明收敛",
+          "expect": "series_convergence",
+          "top3": [
+            "series_convergence",
+            "harmonic_series",
+            "abs_cond_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "闭包里改外面的变量为什么没生效",
+          "expect": "py_scope",
+          "top3": [
+            "py_scope",
+            "partial_derivative",
+            "harmonic_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "生成器遍历一遍就空了",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "装饰完函数名字变成 wrapper 了",
+          "expect": "py_decorator",
+          "top3": [
+            "py_decorator",
+            "py_scope",
+            "chain_rule"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "长方形矩阵能不能做分解",
+          "expect": "svd",
+          "top3": [
+            "svd",
+            "mat_mul",
+            "power_series"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "把图片平移算不算线性变换",
+          "expect": "linear_transform",
+          "top3": [
+            "linear_transform",
+            "mat_mul",
+            "determinant"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "上限是变量的积分怎么求导",
+          "expect": "fundamental_theorem",
+          "top3": [
+            "fundamental_theorem",
+            "chain_rule",
+            "integral_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "缓动里哪种是先慢后快",
+          "expect": "my_easing",
+          "top3": [
+            "my_easing",
+            "my_keyframe",
+            "my_storyboard"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "分镜表哪一列影响片子快慢",
+          "expect": "my_storyboard",
+          "top3": [
+            "my_storyboard",
+            "py_exception",
+            "my_composition"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "延迟加载有什么好处",
+          "expect": "py_generator",
+          "top3": [
+            "py_comprehension",
+            "py_generator",
+            "my_keyframe"
+          ],
+          "hit1": false,
+          "hit3": true
+        },
+        {
+          "query": "怎么让函数记住上次算到哪",
+          "expect": "py_generator",
+          "top3": [
+            "py_generator",
+            "py_scope",
+            "py_comprehension"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "矩阵压扁了还能不能还原",
+          "expect": "determinant",
+          "top3": [
+            "determinant",
+            "mat_mul",
+            "vec_basis"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "求和次序为什么不能随便换",
+          "expect": "abs_cond_convergence",
+          "top3": [
+            "abs_cond_convergence",
+            "power_series",
+            "series_convergence"
+          ],
+          "hit1": true,
+          "hit3": true
+        },
+        {
+          "query": "多层嵌套的时候内层变化怎么算进去",
+          "expect": "chain_rule",
+          "top3": [
+            "chain_rule",
+            "partial_derivative",
+            "derivative_def"
+          ],
+          "hit1": true,
+          "hit3": true
+        }
+      ]
+    }
+  }
+}
