@@ -194,6 +194,20 @@ def search(req: SearchReq):
                                graph_hops=req.graph_hops, subject=req.subject)
 
 
+class TutorReq(BaseModel):
+    query: str
+    mode: str = "hybrid"
+    top_k: int = 3
+
+
+@app.post("/api/tutor/explain")
+def tutor_explain(req: TutorReq):
+    q = (req.query or "").strip()
+    if not q:
+        raise HTTPException(status_code=400, detail="查询不能为空")
+    return orchestrator.tutor_rag(q, mode=req.mode, top_k=req.top_k)
+
+
 @app.get("/api/kg/{uid}")
 def kg(uid: str):
     return orchestrator.kg_view(uid)
