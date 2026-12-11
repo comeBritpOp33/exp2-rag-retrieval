@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "bm25",
+    "top1": 14,
+    "top3": 17,
+    "avg_ms": 13.33
+  },
+  {
+    "mode": "vector",
+    "top1": 12,
+    "top3": 17,
+    "avg_ms": 13.46
+  },
+  {
+    "mode": "graph",
+    "top1": 14,
+    "top3": 17,
+    "avg_ms": 13.36
+  },
+  {
+    "mode": "hybrid",
+    "top1": 14,
+    "top3": 17,
+    "avg_ms": 15.89
+  },
+  {
+    "mode": "no_graph",
+    "top1": 14,
+    "top3": 16,
+    "avg_ms": 16.31
+  },
+  {
+    "mode": "no_vector",
+    "top1": 14,
+    "top3": 17,
+    "avg_ms": 16.16
+  }
+]
