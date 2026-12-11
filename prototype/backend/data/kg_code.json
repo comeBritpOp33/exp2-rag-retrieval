@@ -1,0 +1,136 @@
+{
+  "subject": "程序设计",
+  "chapter": "Python 进阶",
+  "nodes": [
+    {
+      "id": "py_scope",
+      "name": "Python 作用域与闭包",
+      "requires": [],
+      "summary": "Python 按 LEGB 顺序查找名字：局部、外层函数、全局、内置。闭包指内层函数引用外层函数的变量并返回，被引用的变量随函数对象一起存活，因此可以保存状态而不用全局变量。",
+      "pitfall": "在闭包里给外层变量赋值却不写 nonlocal，实际创建了一个新的局部变量。",
+      "items": [
+        {
+          "q": "闭包内修改外层变量需要哪个关键字？",
+          "options": [
+            "global",
+            "nonlocal",
+            "static",
+            "self"
+          ],
+          "answer": 1,
+          "explain": "nonlocal 声明后才对外层变量赋值。"
+        }
+      ]
+    },
+    {
+      "id": "py_comprehension",
+      "name": "推导式与生成器表达式",
+      "requires": [
+        "py_scope"
+      ],
+      "summary": "列表推导式用一方括号一次性生成列表，生成器表达式用圆括号按需产出元素、不占额外内存。数据量大、只需遍历一次时用生成器表达式；需要重复索引或求长度时才用列表。",
+      "pitfall": "把生成器表达式当成列表反复遍历，第二次遍历得到空结果。",
+      "items": [
+        {
+          "q": "生成器表达式的求值特点是？",
+          "options": [
+            "一次性全部算出",
+            "惰性逐个产出",
+            "结果可重复遍历",
+            "返回元组"
+          ],
+          "answer": 1,
+          "explain": "生成器惰性求值，遍历一次即耗尽。"
+        }
+      ]
+    },
+    {
+      "id": "py_decorator",
+      "name": "装饰器",
+      "requires": [
+        "py_scope"
+      ],
+      "summary": "装饰器是接收函数并返回新函数的高阶函数，用 @ 语法糖挂到目标函数上。常用于日志、缓存、鉴权；用 functools.wraps 保留原函数的名字与文档字符串。",
+      "pitfall": "不加 functools.wraps，导致被装饰函数的 __name__ 变成 wrapper，调试信息全丢。",
+      "items": [
+        {
+          "q": "functools.wraps 的主要作用是？",
+          "options": [
+            "提升执行速度",
+            "保留原函数元信息",
+            "实现缓存",
+            "处理异常"
+          ],
+          "answer": 1,
+          "explain": "它把原函数的名字、文档等复制到包装函数上。"
+        }
+      ]
+    },
+    {
+      "id": "py_generator",
+      "name": "生成器与 yield",
+      "requires": [
+        "py_comprehension"
+      ],
+      "summary": "含 yield 的函数调用时返回生成器对象，函数体在每次 next 时推进到下一个 yield 并挂起，局部变量状态得以保留。适合流式处理与无限序列。",
+      "pitfall": "在生成器里 return 一个值并期望它作为结果返回，实际只终止迭代。",
+      "items": [
+        {
+          "q": "生成器函数中 return 值的含义是？",
+          "options": [
+            "作为迭代结果",
+            "终止迭代并作为 StopIteration 的值",
+            "被忽略",
+            "抛出异常"
+          ],
+          "answer": 1,
+          "explain": "return 触发 StopIteration，值挂在异常上。"
+        }
+      ]
+    },
+    {
+      "id": "py_exception",
+      "name": "异常处理与自定义异常",
+      "requires": [
+        "py_scope"
+      ],
+      "summary": "try/except/else/finally 四段各司其职：except 捕获特定异常，else 在没有异常时执行，finally 无论成败都执行。自定义异常应继承 Exception，携带可读的上下文信息。",
+      "pitfall": "用裸 except 捕获所有异常，把 KeyboardInterrupt 与真正的程序错误一起吞掉。",
+      "items": [
+        {
+          "q": "try 块没有异常时，哪一段会执行？",
+          "options": [
+            "except",
+            "else",
+            "finally 之外的都不执行",
+            "只执行 except"
+          ],
+          "answer": 1,
+          "explain": "else 在无异常时执行，finally 总是执行。"
+        }
+      ]
+    },
+    {
+      "id": "py_class",
+      "name": "类继承与方法解析顺序",
+      "requires": [
+        "py_exception"
+      ],
+      "summary": "Python 支持多继承，方法解析顺序按 C3 线性化生成 MRO，super() 沿 MRO 找下一个类。多继承下显式写出 super() 而不是直接调用父类名，才能保证协作式初始化正确。",
+      "pitfall": "在菱形继承里用 类名.方法 直接调用父类，导致同一祖先被初始化两次。",
+      "items": [
+        {
+          "q": "super() 沿什么顺序查找？",
+          "options": [
+            "定义顺序",
+            "MRO",
+            "字母序",
+            "继承深度"
+          ],
+          "answer": 1,
+          "explain": "super 沿 MRO 找下一个类。"
+        }
+      ]
+    }
+  ]
+}
