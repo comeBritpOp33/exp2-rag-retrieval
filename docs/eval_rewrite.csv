@@ -1,0 +1,43 @@
+﻿阶段,query,rewritten,expect,top3,hit1,hit3,expanded,ms
+before,为什么有的级数越加越多最后会超过任何给定的数,为什么有的级数越加越多最后会超过任何给定的数,harmonic_series,harmonic_series|limit_definition|geometric_series,True,True,False,14.57
+before,数列里的项要多接近才算有极限,数列里的项要多接近才算有极限,limit_definition,limit_definition|series_convergence|ratio_test,True,True,False,13.59
+before,一项拆成两半一直加下去会不会收敛,一项拆成两半一直加下去会不会收敛,geometric_series,limit_definition|abs_cond_convergence|series_convergence,False,False,False,13.55
+before,通项里带阶乘的级数用什么办法判断,通项里带阶乘的级数用什么办法判断,ratio_test,series_convergence|ratio_test|harmonic_series,False,True,False,13.47
+before,取绝对值以后就不收敛的级数叫什么,取绝对值以后就不收敛的级数叫什么,abs_cond_convergence,abs_cond_convergence|geometric_series|series_convergence,True,True,False,14.27
+before,找更小的发散级数来证明它也发散,找更小的发散级数来证明它也发散,comparison_test,harmonic_series|comparison_test|geometric_series,False,True,False,13.59
+before,算完收敛半径还要回头检查两端吗,算完收敛半径还要回头检查两端吗,power_series,power_series|taylor_series|series_convergence,True,True,False,14.0
+before,部分和有界能不能直接说明收敛,部分和有界能不能直接说明收敛,series_convergence,series_convergence|power_series|harmonic_series,True,True,False,13.38
+before,闭包里改外面的变量为什么没生效,闭包里改外面的变量为什么没生效,py_scope,py_scope|partial_derivative|harmonic_series,True,True,False,13.54
+before,生成器遍历一遍就空了,生成器遍历一遍就空了,py_generator,py_comprehension|py_generator|my_keyframe,False,True,False,13.41
+before,装饰完函数名字变成 wrapper 了,装饰完函数名字变成 wrapper 了,py_decorator,py_decorator|py_scope|chain_rule,True,True,False,13.38
+before,长方形矩阵能不能做分解,长方形矩阵能不能做分解,svd,svd|mat_mul|power_series,True,True,False,13.72
+before,把图片平移算不算线性变换,把图片平移算不算线性变换,linear_transform,linear_transform|mat_mul|determinant,True,True,False,13.46
+before,上限是变量的积分怎么求导,上限是变量的积分怎么求导,fundamental_theorem,fundamental_theorem|integral_def|chain_rule,True,True,False,13.65
+before,缓动里哪种是先慢后快,缓动里哪种是先慢后快,my_easing,my_easing|my_keyframe|my_storyboard,True,True,False,13.74
+before,分镜表哪一列影响片子快慢,分镜表哪一列影响片子快慢,my_storyboard,my_storyboard|py_exception|my_composition,True,True,False,13.54
+before,延迟加载有什么好处,延迟加载有什么好处,py_generator,harmonic_series|my_keyframe|py_class,False,False,False,13.18
+before,怎么让函数记住上次算到哪,怎么让函数记住上次算到哪,py_generator,geometric_series|chain_rule|py_decorator,False,False,False,15.91
+before,矩阵压扁了还能不能还原,矩阵压扁了还能不能还原,determinant,mat_mul|vec_basis|power_series,False,False,False,16.14
+before,求和次序为什么不能随便换,求和次序为什么不能随便换,abs_cond_convergence,abs_cond_convergence|linear_transform|harmonic_series,True,True,False,15.98
+before,多层嵌套的时候内层变化怎么算进去,多层嵌套的时候内层变化怎么算进去,chain_rule,chain_rule|py_scope|derivative_def,True,True,False,16.41
+after,为什么有的级数越加越多最后会超过任何给定的数,为什么有的级数越加越多最后会超过任何给定的数,harmonic_series,harmonic_series|limit_definition|geometric_series,True,True,False,17.22
+after,数列里的项要多接近才算有极限,数列里的项要多接近才算有极限,limit_definition,limit_definition|series_convergence|ratio_test,True,True,False,16.61
+after,一项拆成两半一直加下去会不会收敛,一项拆成两半一直加下去会不会收敛 几何级数 公比 等比 收敛,geometric_series,geometric_series|abs_cond_convergence|series_convergence,True,True,True,17.0
+after,通项里带阶乘的级数用什么办法判断,通项里带阶乘的级数用什么办法判断 比值判别法 相邻项 相除,ratio_test,ratio_test|series_convergence|comparison_test,True,True,True,17.05
+after,取绝对值以后就不收敛的级数叫什么,取绝对值以后就不收敛的级数叫什么,abs_cond_convergence,abs_cond_convergence|geometric_series|series_convergence,True,True,False,16.68
+after,找更小的发散级数来证明它也发散,找更小的发散级数来证明它也发散,comparison_test,harmonic_series|comparison_test|geometric_series,False,True,False,16.75
+after,算完收敛半径还要回头检查两端吗,算完收敛半径还要回头检查两端吗 收敛半径 端点 单独判断,power_series,power_series|taylor_series|series_convergence,True,True,True,16.84
+after,部分和有界能不能直接说明收敛,部分和有界能不能直接说明收敛,series_convergence,series_convergence|power_series|harmonic_series,True,True,False,16.42
+after,闭包里改外面的变量为什么没生效,闭包里改外面的变量为什么没生效,py_scope,py_scope|partial_derivative|harmonic_series,True,True,False,16.76
+after,生成器遍历一遍就空了,生成器遍历一遍就空了,py_generator,py_comprehension|py_generator|my_keyframe,False,True,False,16.5
+after,装饰完函数名字变成 wrapper 了,装饰完函数名字变成 wrapper 了 装饰器 functools.wraps 元信息,py_decorator,py_decorator|py_scope|chain_rule,True,True,True,14.86
+after,长方形矩阵能不能做分解,长方形矩阵能不能做分解,svd,svd|mat_mul|power_series,True,True,False,15.71
+after,把图片平移算不算线性变换,把图片平移算不算线性变换,linear_transform,linear_transform|mat_mul|determinant,True,True,False,16.8
+after,上限是变量的积分怎么求导,上限是变量的积分怎么求导,fundamental_theorem,fundamental_theorem|integral_def|chain_rule,True,True,False,16.59
+after,缓动里哪种是先慢后快,缓动里哪种是先慢后快,my_easing,my_easing|my_keyframe|my_storyboard,True,True,False,16.57
+after,分镜表哪一列影响片子快慢,分镜表哪一列影响片子快慢,my_storyboard,my_storyboard|py_exception|my_composition,True,True,False,16.57
+after,延迟加载有什么好处,延迟加载有什么好处 生成器 惰性求值 逐个产出 不占内存,py_generator,py_comprehension|py_generator|my_keyframe,False,True,True,17.03
+after,怎么让函数记住上次算到哪,怎么让函数记住上次算到哪 生成器 yield 挂起 局部变量 状态保留,py_generator,py_generator|py_scope|py_comprehension,True,True,True,16.92
+after,矩阵压扁了还能不能还原,矩阵压扁了还能不能还原 行列式 不可逆 体积 伸缩,determinant,determinant|mat_mul|vec_basis,True,True,True,16.89
+after,求和次序为什么不能随便换,求和次序为什么不能随便换 重排 条件收敛 绝对收敛,abs_cond_convergence,abs_cond_convergence|power_series|series_convergence,True,True,True,17.16
+after,多层嵌套的时候内层变化怎么算进去,多层嵌套的时候内层变化怎么算进去 链式法则 复合函数 内层导数,chain_rule,chain_rule|partial_derivative|py_scope,True,True,True,17.02
