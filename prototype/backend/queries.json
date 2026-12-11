@@ -1,0 +1,107 @@
+[
+  {
+    "query": "为什么有的级数越加越多最后会超过任何给定的数",
+    "expect": "harmonic_series",
+    "subject": "math"
+  },
+  {
+    "query": "数列里的项要多接近才算有极限",
+    "expect": "limit_definition",
+    "subject": "math"
+  },
+  {
+    "query": "一项拆成两半一直加下去会不会收敛",
+    "expect": "geometric_series",
+    "subject": "math"
+  },
+  {
+    "query": "通项里带阶乘的级数用什么办法判断",
+    "expect": "ratio_test",
+    "subject": "math"
+  },
+  {
+    "query": "取绝对值以后就不收敛的级数叫什么",
+    "expect": "abs_cond_convergence",
+    "subject": "math"
+  },
+  {
+    "query": "找更小的发散级数来证明它也发散",
+    "expect": "comparison_test",
+    "subject": "math"
+  },
+  {
+    "query": "算完收敛半径还要回头检查两端吗",
+    "expect": "power_series",
+    "subject": "math"
+  },
+  {
+    "query": "部分和有界能不能直接说明收敛",
+    "expect": "series_convergence",
+    "subject": "math"
+  },
+  {
+    "query": "闭包里改外面的变量为什么没生效",
+    "expect": "py_scope",
+    "subject": "code"
+  },
+  {
+    "query": "生成器遍历一遍就空了",
+    "expect": "py_generator",
+    "subject": "code"
+  },
+  {
+    "query": "装饰完函数名字变成 wrapper 了",
+    "expect": "py_decorator",
+    "subject": "code"
+  },
+  {
+    "query": "长方形矩阵能不能做分解",
+    "expect": "svd",
+    "subject": "linalg"
+  },
+  {
+    "query": "把图片平移算不算线性变换",
+    "expect": "linear_transform",
+    "subject": "linalg"
+  },
+  {
+    "query": "上限是变量的积分怎么求导",
+    "expect": "fundamental_theorem",
+    "subject": "calculus"
+  },
+  {
+    "query": "缓动里哪种是先慢后快",
+    "expect": "my_easing",
+    "subject": "mycourse"
+  },
+  {
+    "query": "分镜表哪一列影响片子快慢",
+    "expect": "my_storyboard",
+    "subject": "mycourse"
+  },
+  {
+    "query": "延迟加载有什么好处",
+    "expect": "py_generator",
+    "subject": "code"
+  },
+  {
+    "query": "怎么让函数记住上次算到哪",
+    "expect": "py_generator",
+    "subject": "code"
+  },
+  {
+    "query": "矩阵压扁了还能不能还原",
+    "expect": "determinant",
+    "subject": "linalg"
+  },
+  {
+    "query": "求和次序为什么不能随便换",
+    "expect": "abs_cond_convergence",
+    "subject": "math"
+  },
+  {
+    "query": "多层嵌套的时候内层变化怎么算进去",
+    "expect": "chain_rule",
+    "subject": "calculus"
+  }
+]
